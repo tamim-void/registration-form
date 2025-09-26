@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <style>
+        body { margin: 50px; }
+        form { width: 500px; padding: 20px; border: 1px solid #ccc; border-radius: 5px; }
+        input, button { width: 100%; padding: 10px; margin: 5px; }
+    </style>
+</head>
+<body>
+
+    <h2>Student Registration Form</h2>
+    <form action="process.php" method="post">
+        <input type="text" name="name" placeholder="Enter Name" required>
+        <input type="email" name="email" placeholder="Enter Email" required>
+        <input type="text" name="phone" placeholder="Enter Phone" required>
+        <input type="text" name="subject" placeholder="Enter Subject" required>
+        <input type="password" name="password" placeholder="Enter Password" required>
+        <button type="submit">Submit</button>
+    </form>
+
+</body>
+</html>
